@@ -2,11 +2,15 @@ Package: SACAT
 Type: Package
 BiocType: Software
 Title: Structural-Absence and Conditional-Abundance Testing
-Version: 0.99.4
-Authors@R:
+Version: 0.99.5
+Authors@R: c(
     person("Yiqian", "Zhang", email = "zhang.16383@osu.edu",
            role = c("aut", "cre"),
-           comment = c(ORCID = "0009-0004-0296-912X"))
+           comment = c(ORCID = "0009-0004-0296-912X")),
+    person("Zihan", "Zhu", role = "aut",
+           comment = c(ORCID = "0009-0005-5523-8328")),
+    person("Shili", "Lin", role = "aut",
+           comment = c(ORCID = "0000-0003-2467-4491")))
 URL: https://github.com/Statwright/SACAT
 BugReports: https://github.com/Statwright/SACAT/issues
 Description: Provides depth-aware taxon-level inference for microbiome count

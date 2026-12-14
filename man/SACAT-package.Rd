@@ -35,6 +35,8 @@ Useful links:
 Authors:
 \itemize{
   \item Yiqian Zhang \email{zhang.16383@osu.edu} (\href{https://orcid.org/0009-0004-0296-912X}{ORCID})
+  \item Zihan Zhu (\href{https://orcid.org/0009-0005-5523-8328}{ORCID})
+  \item Shili Lin (\href{https://orcid.org/0000-0003-2467-4491}{ORCID})
 }
 
 }
